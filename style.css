@@ -1,0 +1,167 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.navbar{
+    background-color: #3b2a20;
+    padding: 15px 20px;
+    text-align: center;
+}
+.logo{
+    color: #f5c16c;
+    font-size: 30px;
+    font-family: Georgia, serif;
+    font-weight: bold;
+    margin-right: 18px; 
+}
+.nav-links a{
+    color: white;
+    text-decoration: none;
+    text-transform: uppercase;
+    border: 1px solid #f5c16c;
+    padding: 1px 5px;
+    border-radius: 20px;
+    margin: 0px 4px;
+}
+.hero{
+   background-color: #c8742F;
+   padding: 60px 0px;
+   text-align: center;
+   color: white;
+}
+.hero-small{
+    font-style: italic;
+    font-size: 40px;
+}
+.hero-title{
+    text-transform: uppercase;
+    font-family:Georgia, serif;
+    padding: 1px 10px;
+    margin: 10px;
+    font-size: 62px;
+}
+.hero-text{
+    font-size: 20px;
+    font-family:Georgia, serif;
+    margin-bottom: 30px;
+}    
+.btn{
+    text-decoration: none;
+    text-transform: uppercase;
+    padding: 10px;
+    border: 1px solid white;
+    border-radius: 20px;
+    color:#eae2de;
+    font-weight: bold;
+    background-color: #3b2a20;
+}
+.section{
+    text-align: center;
+}
+.section-title{
+    margin: 50px auto;
+    border-bottom: 2px solid rgb(153, 8, 8);
+    max-width: 180px;
+    white-space: nowrap;
+}
+.about-text{
+    width: 900px;
+    font-size: 20px;
+    margin: 50px auto;
+}
+#menu{
+    background-color: #e8bb8e;
+    max-width: 900px;
+    max-height: 500px;
+    margin: 0px auto;
+    border-radius: 10px;
+    overflow-y: auto;
+}
+.card{
+    height: 200px;
+    width: 250px;
+    margin: 10px;
+    background-color: bisque;
+    display: inline-block;
+    border-radius: 20px;
+}
+.card-icon{
+    border: 2px dotted rgb(153, 8, 8);
+    font-size: 40px;
+    margin: 0px auto;
+    height: 75px;
+    width: 75px;
+    border-radius: 40px;
+    padding-top: 8px;
+    margin-top: 10px;
+    background-color: rgba(217, 197, 195, 0.608); 
+}
+.card-title{
+    margin-top: 10px;
+}
+.offer{
+    background-color: #f6b649;
+    text-align: center;
+    border: 2px dotted darkred;
+    margin: 20px auto;
+    padding: 0px auto;
+}
+.offer-text{
+    margin: 20px;
+    font-size: 19px;
+}
+strong{
+    color: darkred;
+}
+.reviews-box{
+    max-width: 600px;
+    max-height: 200px;
+    margin: 2px auto;
+    overflow-y: scroll;
+    background-color: bisque;
+}
+.reviews-box .review{
+    font-size: 20px;
+    margin: 10px;
+    border-left: 4px solid darkred;
+    background-color: rgba(217, 197, 195, 0.608);
+    width: 60x;
+    height: 60px;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.info-box{
+    height: 200px;
+    width: 250px;
+    background-color: rgba(248, 184, 137, 0.529);
+    border: 2px dashed rgb(73, 15, 15);
+    border-radius: 10px;
+    display: inline-flex;
+    box-sizing: border-box;
+    margin: 15px;
+    vertical-align: top;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    margin-top: -15px;
+}
+.secret{
+    visibility: hidden;
+}
+.footer{
+    text-align: center;
+    background-color: #3b2a20;
+    padding: 10px;
+    font-size: 18px;
+    font-family: Georgia, serif;
+    color: #d6c9c1;
+    margin-top: 20px;
+
+}
+
+
+
